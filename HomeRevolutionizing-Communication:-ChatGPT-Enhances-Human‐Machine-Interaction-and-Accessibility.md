@@ -1,6 +1,6 @@
 # ChatGPT: Enhancing Communication Through AI
 
-In recent years, artificial intelligence (AI) has been making great strides in improving various aspects of our lives. From self-driving cars to smart home devices, AI technology has become increasingly integrated into our daily routines. One area where AI has shown great potential is in enhancing human communication. With the development of , a language model created by OpenAI, conversations with AI have become more human-like and accessible to everyone.
+In recent years, artificial intelligence (AI) has been making great strides in improving various aspects of our lives. From self-driving cars to smart home devices, AI technology has become increasingly integrated into our daily routines. One area where AI has shown great potential is in enhancing human communication. With the development of [ChatGPT](http://login-chatgpt.net/), a language model created by OpenAI, conversations with AI have become more human-like and accessible to everyone.
 
 # Understanding ChatGPT
 
